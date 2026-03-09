@@ -3,7 +3,7 @@ body {
   background-color: rgb(223, 228, 228);
   font-family: Verdana, Geneva, Tahoma, sans-serif;
 
-  dile-nav {
+  /* dile-nav {
     background-color: rgb(114, 29, 153);
     padding: 0.5rem;
     display: flex;
@@ -14,7 +14,15 @@ body {
   --dile-tab-background-color: transparent;
   --dile-tab-selected-text-color: #396;
   --dile-tab-selected-background-color: transparent;
-  --dile-tab-selected-line-color: #396;
+  --dile-tab-selected-line-color: #396; */
+  dile-nav {
+    background-color: rgb(114, 29, 153);
+  }
+  --dile-app-drawer-content-width: 250px;
+  --dile-on-primary-color: #fff;
+  --dile-hamburger-padding-y: 0;
+  --dile-hamburger-active-color: #fff;
+  --dile-selector-selected-background-color: rgb(89, 170, 224, 0.7);
 }
 h1 {
   font-weight: 300;
@@ -24,4 +32,21 @@ h1 {
 section {
   margin: 2rem 1rem;
   padding: 0 1rem;
+}
+.title {
+  display: flex;
+  align-items: center;
+}
+dile-nav img {
+  height: 1.8rem;
+  margin-right: 0.5rem;
+}
+dile-menu-hamburger dile-selector {
+  padding: 1rem 0.2rem;
+}
+dile-pages {
+  padding: 1rem;
+}
+dile-pages h-2 {
+  margin-top: 0;
 }
